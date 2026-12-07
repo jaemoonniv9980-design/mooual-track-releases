@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:mooual="https://mooual.app/appcast">
+  <channel>
+    <title>MOOUAL Track</title>
+    <!-- 새 버전을 낼 때 맨 위에 <item> 을 더한다. 형식은 desktop/tool/release/appcast.example.xml -->
+  </channel>
+</rss>
