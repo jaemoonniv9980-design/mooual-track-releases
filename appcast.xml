@@ -2,6 +2,21 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:mooual="https://mooual.app/appcast">
   <channel>
     <title>MOOUAL Track</title>
+    <item>
+      <title>1.0.0</title>
+      <pubDate>Mon, 07 Dec 2026 22:25:33 +0900</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <mooual:summary>MOOUAL Track 첫 버전이에요. 요청부터 배포까지 트랙으로 관리해요.</mooual:summary>
+      <description><![CDATA[
+        <h3>트랙으로 일 맡기기</h3><p>요청을 적으면 오케스트레이터가 계획을 세우고, QA와 DevOps 팀 에이전트가 검사와 배포 준비를 도와요.</p>
+        <h3>플러그인 화면</h3><p>Claude Code에 설치한 플러그인 가운데 Track에서 쓸 것을 골라요.</p>
+        <h3>트랙마다 브랜치</h3><p>트랙을 시작하면 브랜치를 만들고, 푸시할 때 자동으로 합쳐요. 지난 트랙의 어느 시점으로든 돌아갈 수 있어요.</p>
+        <h3>앱 업데이트</h3><p>새 버전이 나오면 알려 주고, 진행 중인 트랙이 끝난 뒤에 설치할 수 있어요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.0.0/MOOUAL-Track-1.0.0-macos.zip" sparkle:os="macos" sparkle:edSignature="Y9POZwXMWM4hRXKJBIfxx3PIasmIs6ihsZ9m3kPQ+QisiqnpURTNLKiDah/nVcX8+W9O6UhCTURZ2GuGFlBCCA==" length="28177862" type="application/octet-stream" />
+    </item>
     <!-- 새 버전을 낼 때 맨 위에 <item> 을 더한다. 형식은 desktop/tool/release/appcast.example.xml -->
   </channel>
 </rss>
