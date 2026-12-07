@@ -3,6 +3,20 @@
   <channel>
     <title>MOOUAL Track</title>
     <item>
+      <title>1.0.2</title>
+      <pubDate>Tue, 08 Dec 2026 00:10:37 +0900</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <mooual:summary>배포 준비를 부탁하면 무엇을 배포할지 먼저 묻고, 터미널 입력 권한과 베타 알림 표시를 손봤어요.</mooual:summary>
+      <description><![CDATA[
+        <h3>배포할 것을 먼저 물어요</h3><p>배포 준비를 부탁할 때 배포할 것(앱, 사이트 등)이 여러 개면 "무엇을 배포할까요?"를 먼저 물어요.</p>
+        <h3>설치한 앱의 터미널 입력</h3><p>설치 파일로 받은 앱에서도 명령 묶음의 "터미널에 입력" 단추가 터미널을 열 수 있도록 권한을 더했어요.</p>
+        <h3>베타 알림 표시</h3><p>새 버전 알림에서 베타 버전이 정식 버전과 구별돼서 보여요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.0.2/MOOUAL-Track-1.0.2-macos.zip" sparkle:os="macos" sparkle:edSignature="RKH7HYjB1pz7giaeuAzwOJh8LhjjjvvFqeeI8w3wMKhuGgR67Aqe+LYVXjqKT5KB0F/RDH+hyyddkCPFbStGBg==" length="28179395" type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.0.1</title>
       <pubDate>Mon, 07 Dec 2026 22:48:45 +0900</pubDate>
       <sparkle:version>2</sparkle:version>
