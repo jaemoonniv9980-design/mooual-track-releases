@@ -3,6 +3,20 @@
   <channel>
     <title>MOOUAL Track</title>
     <item>
+      <title>1.0.3</title>
+      <pubDate>Tue, 08 Dec 2026 01:38:03 +0900</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <mooual:summary>처음 설치 화면에서 Git 설치 창을 다시 불러올 수 있고, Claude 로그인이 끝나지 않을 때 코드를 붙여 넣어 마칠 수 있어요.</mooual:summary>
+      <description><![CDATA[
+        <h3>Claude 로그인이 끝나지 않던 문제</h3><p>브라우저에 로그인 코드가 보이면 처음 설치 화면의 칸에 붙여 넣어 로그인을 마칠 수 있어요. 코드가 틀렸거나 시간이 지났을 때는 다시 시도하라는 안내가 나와요.</p>
+        <h3>요금제 안내</h3><p>Claude Code는 Pro나 Max 요금제가 있어야 써요. 로그인 화면에서 무료 요금제를 고르지 않도록 미리 알려 드리고, 이미 무료로 가입했다면 요금제를 바꾸는 링크를 눌러 이동할 수 있어요.</p>
+        <h3>Git 설치 창이 뒤에 숨을 때</h3><p>맥에서 Git을 설치할 때 Apple 설치 창이 다른 창 뒤에 숨으면 "설치 창 보기" 단추로 앞으로 불러올 수 있어요. 창 이름도 화면에 적어 두었어요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.0.3/MOOUAL-Track-1.0.3-macos.zip" sparkle:os="macos" sparkle:edSignature="eJDy2+30qt3kiZbgOBssOavFw13B6Hl+5ePrI1Yd1kFUj8/AjCsVSd7sOpEFQat9lSiXNhtMoGJUxbQ1NLZPCQ==" length="28197223" type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.0.2</title>
       <pubDate>Tue, 08 Dec 2026 00:10:37 +0900</pubDate>
       <sparkle:version>3</sparkle:version>
