@@ -8,10 +8,13 @@
       <sparkle:version>2</sparkle:version>
       <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
-      <mooual:summary>시안 검수가 바뀐 화면만 보도록 바뀌어 토큰을 덜 써요.</mooual:summary>
+      <mooual:summary>시안 검수가 이번에 바뀐 화면만 보도록 바뀌어, 시안이 많은 프로젝트에서 토큰과 기다리는 시간이 크게 줄어요.</mooual:summary>
       <description><![CDATA[
-        <h3>시안 검수는 바뀐 화면만</h3><p>시안을 더하거나 고치면 QA가 그 화면만 다시 검수해요. 시안이 많은 프로젝트에서 토큰이 크게 줄어요.</p>
-        <h3>검수 기록 이어 쓰기</h3><p>화면마다 마지막 검수 결과가 남아서, 바뀌지 않은 화면은 지난 결과를 그대로 써요.</p>
+        <h3>시안 검수는 바뀐 화면만</h3><p>오케스트레이터가 이번에 새로 그렸거나 고친 화면의 이름을 적어 QA 디자인 검수에 넘기고, QA는 그 화면만 열어 봐요. 시안 전체를 검수하는 건 새 서비스의 첫 시안 때 한 번뿐이에요. 화면이 수십 장인 프로젝트에서 한 장을 더해도 그 한 장만 검수해요.</p>
+        <h3>다시 검수는 지적받은 화면만</h3><p>"꼭 고칠 것"을 고친 뒤 다시 검수할 때는 그 지적이 나온 화면만 다시 봐요. 이미 통과한 화면은 다시 열지 않아요.</p>
+        <h3>디자인 가이드라인은 코드로 대조</h3><p>색, 글꼴, 글자 크기와 굵기, 간격, 모서리, 그림자는 시안 코드를 읽어 스타일 가이드 값과 바로 비교해요. 화면 캡처는 배치와 분위기 같은 AI 티를 볼 때 화면마다 한 번만 해요. 캡처가 대화에 쌓여 토큰이 불어나던 문제가 줄어요.</p>
+        <h3>화면별 검수 기록</h3><p>검수 결과 문서를 매번 새로 쓰지 않고 이어 써요. 맨 아래 "화면별 마지막 검수" 표에 화면마다 날짜와 결과가 남아서, 바뀌지 않은 화면은 지난 결과를 그대로 믿고 넘어가요.</p>
+        <h3>검수할 화면을 모르면 먼저 물어요</h3><p>바뀐 화면 목록 없이 검수를 맡으면 QA가 바로 전체를 보지 않고, 먼저 오케스트레이터에게 어떤 화면이 바뀌었는지 물어요.</p>
       ]]></description>
       <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.0.1/MOOUAL-Track-1.0.1-macos.zip" sparkle:os="macos" sparkle:edSignature="LKQb+mPkeXIxIWD9FYTgJ7QZ7psGPuWtZw14xnhau28DXayxDXy2ZvJLiPNMFYYrSzTiY5kFMoTlwJ79yvdrDA==" length="28178423" type="application/octet-stream" />
     </item>
