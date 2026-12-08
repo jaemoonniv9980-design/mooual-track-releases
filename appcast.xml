@@ -3,6 +3,21 @@
   <channel>
     <title>MOOUAL Track</title>
     <item>
+      <title>1.0.5</title>
+      <pubDate>Tue, 08 Dec 2026 10:40:15 +0900</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <mooual:summary>모델과 노력 수준을 팀 자리마다 따로 고를 수 있어요. "빠르게" 진행도 이제 오케스트레이터 모델을 써요.</mooual:summary>
+      <description><![CDATA[
+        <h3>자리마다 모델을 골라요</h3><p>설정의 "팀별 모델과 노력 수준"에서 팀을 펼치면 자리마다 모델과 노력 수준을 함께 고를 수 있어요. 바꾼 자리에는 표시가 붙고, [기본으로 되돌리기]로 한 번에 되돌려요.</p>
+        <h3>직급 칸이 없어졌어요</h3><p>팀장, 시니어, 주니어를 한꺼번에 바꾸던 칸은 없어요. 전에 직급별로 바꿔 둔 값은 해당 자리들로 옮겨져요.</p>
+        <h3>"빠르게" 진행할 때</h3><p>"빠르게 진행할 때" 설정이 없어졌어요. "빠르게"를 골라도 오케스트레이터에 정한 모델과 노력 수준(기본 Opus 5.5, 보통)으로 일해요. 전 기본값(Sonnet 5.5)보다 사용량이 늘 수 있어요. 아끼려면 설정에서 오케스트레이터 모델을 바꾸세요. 전에 빠르게 칸에 정해 둔 값은 옮기지 않아요.</p>
+        <h3>고친 것</h3><p>화면을 확대하면 설정의 모델 고르기 줄이 넘칠 수 있던 문제를 고쳤어요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.0.5/MOOUAL-Track-1.0.5-macos.zip" sparkle:os="macos" sparkle:edSignature="8Ml3kx5SD0IDqFTkA/ZeifD+R0eoRram181HD3QG3+khiY2X1aRznnV6MIMnmoQHYeysy+2j02s9EUby506fAA==" length="28250428" type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.0.4</title>
       <pubDate>Tue, 08 Dec 2026 10:03:29 +0900</pubDate>
       <sparkle:version>5</sparkle:version>
