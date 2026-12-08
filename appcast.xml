@@ -3,6 +3,18 @@
   <channel>
     <title>MOOUAL Track</title>
     <item>
+      <title>1.0.6</title>
+      <pubDate>Tue, 08 Dec 2026 10:54:26 +0900</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <mooual:summary>승인 요청 알림음을 설정에서 켜고 끌 수 있어요.</mooual:summary>
+      <description><![CDATA[
+        <h3>승인 요청 알림음을 끌 수 있어요</h3><p>설정의 알림 묶음에 "승인 요청 알림음" 스위치가 생겼어요. 끄면 승인, 질문, 계획 승인, 검수를 기다릴 때 맥 알림은 소리 없이 뜨고, 앱을 보고 있을 때도 소리를 내지 않아요. 처음에는 켜져 있어서 따로 바꾸지 않으면 전과 같아요. 완주와 멈춤 알림 소리는 그대로예요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.0.6/MOOUAL-Track-1.0.6-macos.zip" sparkle:os="macos" sparkle:edSignature="uXmH/tQ6K2XrW4zH8w5wqOa+mn1mOa+h24h9dxiiJrGjx7pQxODFyla2ZxfxEzRdXt8koP+MeGCAT6TTVhb4Bw==" length="28251078" type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.0.5</title>
       <pubDate>Tue, 08 Dec 2026 10:40:15 +0900</pubDate>
       <sparkle:version>6</sparkle:version>
