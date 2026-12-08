@@ -3,6 +3,18 @@
   <channel>
     <title>MOOUAL Track</title>
     <item>
+      <title>1.0.17</title>
+      <pubDate>Wed, 09 Dec 2026 01:47:55 +0900</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>1.0.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <mooual:summary>처음 쓰는 사람을 위한 화면 둘러보기를 더했어요.</mooual:summary>
+      <description><![CDATA[
+        <h3>새 기능</h3><p>화면 둘러보기를 더했어요. 예시 데이터로 화면을 한 곳씩 설명해요. 처음 쓰는 분에게는 준비를 마치면 자동으로 시작하고, 카드 도움말도 붙어요. 이미 쓰고 있다면 계정 메뉴의 "튜토리얼 다시 보기"에서 볼 수 있어요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.0.17/MOOUAL-Track-1.0.17-macos.zip" sparkle:os="macos" sparkle:edSignature="KLFYQ3SpUcyQK282T+xBk87ISBM2UobCxMArV1mVaQSyrgGson+IQa9tcfF0+wcGipIZfvwjTehGDJzg9WQcCA==" length="40104735" type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.0.16</title>
       <pubDate>Wed, 09 Dec 2026 00:16:25 +0900</pubDate>
       <sparkle:version>17</sparkle:version>
