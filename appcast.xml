@@ -3,6 +3,18 @@
   <channel>
     <title>MOOUAL Track</title>
     <item>
+      <title>1.0.16</title>
+      <pubDate>Wed, 09 Dec 2026 00:16:25 +0900</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>1.0.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <mooual:summary>팀 채팅에서 할 일이 실수로 끝냄 처리되지 않게 바꿨어요.</mooual:summary>
+      <description><![CDATA[
+        <h3>바뀐 것</h3><p>채팅에 붙은 할 일 카드에서 끝냄 동그라미를 뺐어요. 카드를 누르면 할 일이 열려요. 끝냄 표시는 할 일 목록에서 해요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.0.16/MOOUAL-Track-1.0.16-macos.zip" sparkle:os="macos" sparkle:edSignature="aKtG6MDwIHWfxAbmspJ1y5w6ra7CjkLZS4SBbe2XzpOvQ1v3yQEH3hglPNDA+foiDKdJ+qw2euLyD+esqyuRDw==" length="40041616" type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.0.15</title>
       <pubDate>Tue, 08 Dec 2026 23:52:34 +0900</pubDate>
       <sparkle:version>16</sparkle:version>
