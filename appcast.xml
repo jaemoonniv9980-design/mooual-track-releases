@@ -3,6 +3,18 @@
   <channel>
     <title>MOOUAL Track</title>
     <item>
+      <title>1.0.12</title>
+      <pubDate>Tue, 08 Dec 2026 20:15:47 +0900</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>1.0.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <mooual:summary>프로젝트가 없는 첫 화면에서도 팀 폴더 초대를 볼 수 있어요.</mooual:summary>
+      <description><![CDATA[
+        <h3>고친 것: 첫 화면의 팀 폴더 초대 알림</h3><p>등록한 프로젝트가 아직 없으면 팀 폴더에 초대받아도 알림이 보이지 않았어요. 이제 첫 화면에도 초대 알림이 보이고, &#39;초대 보기&#39;로 바로 확인할 수 있어요. 프로젝트를 불러오지 못한 화면에도 똑같이 보여요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.0.12/MOOUAL-Track-1.0.12-macos.zip" sparkle:os="macos" sparkle:edSignature="W2kH/igZiGbbbEPbPOUZVDvoV9+lhBTrd1G6HeKzCDh6YYpTIqo01KvE579qftGY3F61M7h6ORCLcrCdrAZLCQ==" length="39864160" type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.0.11</title>
       <pubDate>Tue, 08 Dec 2026 19:11:46 +0900</pubDate>
       <sparkle:version>12</sparkle:version>
