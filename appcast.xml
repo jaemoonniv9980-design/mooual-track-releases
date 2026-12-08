@@ -3,6 +3,20 @@
   <channel>
     <title>MOOUAL Track</title>
     <item>
+      <title>1.0.13</title>
+      <pubDate>Tue, 08 Dec 2026 21:39:27 +0900</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>1.0.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <mooual:summary>팀 폴더에서 GitHub 저장소 초대와 수락을 할 수 있어요.</mooual:summary>
+      <description><![CDATA[
+        <h3>새 기능: 참여자 창에서 GitHub 저장소 초대</h3><p>팀원이 [관리자에게 알려 주기]를 누르면, 저장소 관리자가 참여자 창에서 프로젝트별 권한을 보고 초대할 수 있어요. 초대 전에는 확인 창이 뜨고, 자동으로 보내지 않아요. 내보낼 때 GitHub 권한도 지울 수 있어요(기본은 꺼짐).</p>
+        <h3>새 기능: 내 저장소 권한 확인과 초대 수락</h3><p>&#39;내 폴더 연결&#39; 창에서 프로젝트마다 내 GitHub 권한을 보여 주고, 받은 초대가 있으면 바로 수락할 수 있어요.</p>
+        <h3>바뀐 것: 개인정보처리방침</h3><p>GitHub 아이디의 저장, 보는 사람, 전달, 삭제에 관한 내용을 더했어요(2026-12-15 시행). https://mooual-track-landing.vercel.app/privacy 에서 볼 수 있어요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.0.13/MOOUAL-Track-1.0.13-macos.zip" sparkle:os="macos" sparkle:edSignature="zmqsxtDuan6SxsFSbtPmRhjsoH4nUgGF4kA61YWcRZ995sFDTXOmB25Xyqgr6Ie4RaGtSjQlpzgBDM4eYRd+Dg==" length="39934046" type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.0.12</title>
       <pubDate>Tue, 08 Dec 2026 20:15:47 +0900</pubDate>
       <sparkle:version>13</sparkle:version>
