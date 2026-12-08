@@ -3,6 +3,20 @@
   <channel>
     <title>MOOUAL Track</title>
     <item>
+      <title>1.0.15</title>
+      <pubDate>Tue, 08 Dec 2026 23:52:34 +0900</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>1.0.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <mooual:summary>팀 폴더에서 팀원과 바로 채팅할 수 있어요.</mooual:summary>
+      <description><![CDATA[
+        <h3>새 기능: 팀 채팅</h3><p>팀 폴더 위의 [채팅]을 누르면 팀원과 실시간으로 이야기해요. @이름으로 부르고, 공유한 할 일 하나를 붙일 수 있어요. 안 읽은 메시지 수도 보여 줘요.</p>
+        <h3>알아 두세요</h3><p>메시지는 14일 동안만 보이고, 들어오기 전의 대화는 안 보여요. 보낸 메시지는 고치거나 지울 수 없으니 비밀번호는 적지 마세요.</p>
+        <h3>바뀐 것</h3><p>있던 화면의 모양을 바꾸는 일을 맡기면 트랙이 바뀌는 화면의 시안을 먼저 보여 줘요. 팀 폴더를 없애면 채팅도 함께 지워져요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.0.15/MOOUAL-Track-1.0.15-macos.zip" sparkle:os="macos" sparkle:edSignature="isf2H1hfJI19LGTr4Kv4wmY5YWQSIleQ74Ui++gGgIhV6/zL7EEH7CVpHHpLM8IpoCWXSSDHAtZ/aALyBXBcBg==" length="40044424" type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.0.14</title>
       <pubDate>Tue, 08 Dec 2026 22:39:21 +0900</pubDate>
       <sparkle:version>15</sparkle:version>
