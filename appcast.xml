@@ -3,6 +3,22 @@
   <channel>
     <title>MOOUAL Track</title>
     <item>
+      <title>1.0.18</title>
+      <pubDate>Wed, 09 Dec 2026 13:44:01 +0900</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>1.0.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <mooual:summary>GitHub에서 받기와 채팅 알림을 더했어요. 채팅을 보내려면 업데이트해 주세요.</mooual:summary>
+      <description><![CDATA[
+        <h3>새 기능: GitHub에서 받기</h3><p>프로젝트 위쪽에서 GitHub main과 같은지, 새 커밋이 몇 개인지 보고 [받기]로 가져와요. 받을 커밋이 있으면 새 트랙을 시작하기 전에 먼저 받을지 물어요. 고친 파일이 남아 있거나 내용이 갈라졌으면 받지 않아요.</p>
+        <h3>새 기능: 채팅방 목록과 알림</h3><p>사이드바의 "채팅"에서 팀 채팅방을 모아 봐요. 새 메시지는 앱 안 알림창으로 알려 주고, 팀 프로젝트 화면에서도 단추로 채팅을 열어요. 앱이 꺼져 있을 때는 알리지 않아요.</p>
+        <h3>바뀐 것: 채팅 하루 한도</h3><p>팀 폴더마다 모두 합쳐 하루 200개까지 보낼 수 있고, 남은 개수가 보여요. 한국 시간 0시에 다시 채워져요. 채팅을 보내려면 팀원 모두 이 버전으로 업데이트해야 해요.</p>
+        <h3>바뀐 것: 할 일과 새 트랙</h3><p>닫힌 할 일은 제목 앞 아이콘으로 끝냄과 안 하기로를 구분해요. 달력의 팀 할 일에는 폴더 색이 보여요. 새 트랙을 시작할 때 GitHub 확인이 길어지면 "확인 중"이라고 알려 줘요.</p>
+        <h3>고친 것</h3><p>적던 요청과 붙인 파일, 고른 할 일이 프로젝트별로 남아, 다른 화면에 다녀와도 이어 쓸 수 있어요. 앱을 끄면 사라져요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.0.18/MOOUAL-Track-1.0.18-macos.zip" sparkle:os="macos" sparkle:edSignature="PE4ZEoBK0qo+VZGrDE2ohmi/nWaPBYbKFTnRpRnX8HIFWvB7ZpbSTnSyHBhtESyJEiMu3dPfThJ+ibCLWvikAA==" length="40224363" type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.0.17</title>
       <pubDate>Wed, 09 Dec 2026 01:47:55 +0900</pubDate>
       <sparkle:version>18</sparkle:version>
