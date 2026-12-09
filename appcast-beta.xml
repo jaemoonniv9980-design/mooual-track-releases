@@ -3,6 +3,19 @@
   <channel>
     <title>MOOUAL Track</title>
     <item>
+      <title>1.0.20</title>
+      <pubDate>Wed, 09 Dec 2026 21:17:31 +0900</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>1.0.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <mooual:summary>AI 에이전트가 만드는 시안·기획·QA 문서의 파일 이름 규칙을 정리하고, docs 안에 하위 폴더를 만들지 않게 했어요.</mooual:summary>
+      <description><![CDATA[
+        <h3>바뀐 것: 문서 파일 이름 규칙</h3><p>AI 에이전트가 만드는 시안, 기획, QA 문서의 파일 이름 규칙을 한 가지로 맞췄어요. 같은 종류의 문서는 이름만 보고도 찾을 수 있어요.</p>
+        <h3>바뀐 것: docs 하위 폴더</h3><p>AI 에이전트가 docs 폴더 안에 하위 폴더를 새로 만들지 않아요. 문서가 정해진 폴더에 모여 있어서 파일 고르기에서 찾기 쉬워요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.0.20/MOOUAL-Track-1.0.20-macos.zip" sparkle:os="macos" sparkle:edSignature="kIwB5EXXhsfjB6CnKaDdr0XJN0YOfjA8UKL0JpHD+zyk8ncNKvYuIbU+xas7+3sdYuBokQJw6IorEbndSahICQ==" length="40254773" type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.0.19</title>
       <pubDate>Wed, 09 Dec 2026 19:32:38 +0900</pubDate>
       <sparkle:version>20</sparkle:version>
