@@ -3,6 +3,19 @@
   <channel>
     <title>MOOUAL Track</title>
     <item>
+      <title>1.0.24</title>
+      <pubDate>Thu, 10 Dec 2026 18:10:04 +0900</pubDate>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>1.0.24</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <mooual:summary>14일 무료 체험과 사용권이 시작됐어요. 남은 날은 홈 위쪽에서 볼 수 있어요.</mooual:summary>
+      <description><![CDATA[
+        <h3>새 기능: 14일 무료 체험</h3><p>이 버전을 처음 켠 날부터 14일 동안 모든 기능을 무료로 써요. 남은 날은 홈 위쪽 안내 줄에서 볼 수 있어요.</p>
+        <h3>새 기능: 사용권 구매</h3><p>사용권(79,000원)은 한 번만 사면 계속 써요. 앱의 [구매하기]를 누르면 구매 페이지가 열려요. 사용권 하나로 컴퓨터 1대에서 쓸 수 있어요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.0.24/MOOUAL-Track-1.0.24-macos.zip" sparkle:os="macos" sparkle:edSignature="pQccYSSxveTSzwepxDtJOTfRB64OEA7e1pPIQZJMo4dLCPXZmjLmg/q0K1IiAMRhR90wsOWzBdg7jpZ2YabjCA==" length="40680612" type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.0.23</title>
       <pubDate>Thu, 10 Dec 2026 16:42:25 +0900</pubDate>
       <sparkle:version>24</sparkle:version>
