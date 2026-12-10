@@ -3,6 +3,21 @@
   <channel>
     <title>MOOUAL Track</title>
     <item>
+      <title>1.1.0</title>
+      <pubDate>Thu, 10 Dec 2026 23:19:34 +0900</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <mooual:summary>터미널에서 연결한 MCP 서버를 Track에서 쓸 수 있어요. 푸시 충돌은 Claude에게 맡겨 풀 수 있어요.</mooual:summary>
+      <description><![CDATA[
+        <h3>새 기능: 터미널의 MCP 서버 쓰기</h3><p>터미널의 Claude Code에 연결해 둔 MCP 서버(예: Figma)를 플러그인 화면에서 켜면 Track에서도 써요. 처음에는 모두 꺼져 있어요.</p>
+        <h3>새 기능: 푸시 충돌을 Claude에게 맡기기</h3><p>올리기 전에 main과 부딪치는 파일이 있으면 목록을 보여 줘요. [Claude에게 맡기기]를 누르면 Claude가 충돌을 풀어요.</p>
+        <h3>고친 것</h3><p>로그인이나 이용권을 다시 확인할 때 프로젝트와 분류가 사라지던 문제를 고쳤어요. 앱을 두 번 열어도 창이 하나만 떠요.</p>
+        <h3>바뀐 것</h3><p>설정 아이콘이 톱니바퀴 모양으로 바뀌었어요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.1.0/MOOUAL-Track-1.1.0-macos.zip" sparkle:os="macos" sparkle:edSignature="MCMW08LvOIdBCSjmHGeyn5hNi1pv51f6BMVsJhGnoDr/90O2EYFPecdu9jivJG+5h4BR4zm7s05/8lTjQPv3Cg==" length="40741159" type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.0.24</title>
       <pubDate>Thu, 10 Dec 2026 18:19:53 +0900</pubDate>
       <sparkle:version>25</sparkle:version>
