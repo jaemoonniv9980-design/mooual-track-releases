@@ -3,6 +3,20 @@
   <channel>
     <title>MOOUAL Track</title>
     <item>
+      <title>1.0.23</title>
+      <pubDate>Thu, 10 Dec 2026 16:31:50 +0900</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>1.0.23</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <mooual:summary>팀 채팅에 새 메시지 알림음을 더하고, 설정에서 끌 수 있게 했어요. 알림 카드 어디를 눌러도 채팅방이 열려요.</mooual:summary>
+      <description><![CDATA[
+        <h3>새 기능: 채팅 알림음</h3><p>팀 채팅에 새 메시지가 오면 알림과 함께 짧은 소리가 나요. 같은 채팅방에서 메시지가 연달아 와도 5초 안에는 한 번만 울려요.</p>
+        <h3>새 기능: 채팅 알림음 끄기</h3><p>설정의 알림 묶음에서 "채팅 알림음"을 끄면 소리 없이 알림만 떠요.</p>
+        <h3>고친 것: 채팅 알림 카드</h3><p>알림 카드의 버튼뿐 아니라 카드 어디를 눌러도 그 채팅방이 열려요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.0.23/MOOUAL-Track-1.0.23-macos.zip" sparkle:os="macos" sparkle:edSignature="ytNWvxLaWovfMSNlXt8+/ahjUQUMljKGkY9qKozdy/nWoa3pbKt+Q6/5KOEf3hHhjrK+V1IuGDBwIaKKmHsDAg==" length="40669326" type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.0.22</title>
       <pubDate>Thu, 10 Dec 2026 01:36:59 +0900</pubDate>
       <sparkle:version>23</sparkle:version>
