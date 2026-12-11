@@ -4,6 +4,19 @@
     <title>MOOUAL Track</title>
     <item>
       <title>1.1.2</title>
+      <pubDate>Fri, 11 Dec 2026 12:53:19 +0900</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+      <mooual:summary>배포하기 전에 앱 안에서 커밋하고 main에 올릴 수 있어요. 주소와 값을 바로 복사할 수 있어요.</mooual:summary>
+      <description><![CDATA[
+        <h3>새 기능: 배포 카드의 "main에 올리기"</h3><p>@배포 트랙에서는 배포하기 전에 앱 안에서 커밋하고 main에 합쳐 올려요. 이 칸을 마쳐야 [배포하기]가 켜져요. 충돌이 나면 Claude에게 풀기를 맡길 수 있어요. 비밀 파일(.env, 키)이 섞여 있으면 올리지 않아요. 남은 변경이 없으면 커밋 없이 바로 마쳐요.</p>
+        <h3>새 기능: 주소와 값에도 복사 단추</h3><p>사람이 할 일에 나온 웹 주소는 [브라우저에서 열기]로 바로 열거나 복사할 수 있어요. 붙여 넣을 값에도 [복사] 단추가 붙어요.</p>
+        <h3>고친 것</h3><p>GitHub 로그인 창을 기다리느라 git이 멈추던 문제를 고쳤어요. 보호된 브랜치라 올리기가 거부되면 따로 알려 드려요. 대화의 코드 글씨를 끌어서 고를 때 고른 부분이 색으로 보이지 않던 문제를 고쳤어요. 맥에서 html 미리 보기의 왼쪽이 잘리고 밀어서 볼 수 없던 문제를 고쳤어요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.1.2/MOOUAL-Track-1.1.2-windows-setup.exe" sparkle:os="windows" sparkle:edSignature="aMxPqrggLPxCuYWP/5hnVDqxb45Hjnh82HPQ2yADVJyk+f2Dln1SkIi1vADAigbBQsNancmX8QKzMc+WvRdDCA==" length="21486639" type="application/octet-stream" />
+    </item>
+    <item>
+      <title>1.1.2</title>
       <pubDate>Fri, 11 Dec 2026 12:42:46 +0900</pubDate>
       <sparkle:version>28</sparkle:version>
       <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
