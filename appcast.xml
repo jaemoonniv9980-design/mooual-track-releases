@@ -4,6 +4,21 @@
     <title>MOOUAL Track</title>
     <item>
       <title>1.1.3</title>
+      <pubDate>Fri, 11 Dec 2026 20:46:19 +0900</pubDate>
+      <sparkle:version>29</sparkle:version>
+      <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
+      <mooual:summary>긴 보고는 결론만 먼저 보여 줘요. 다음 할 일을 입력창 위에서 알려 주고, 시안 댓글에 사진을 붙일 수 있어요.</mooual:summary>
+      <description><![CDATA[
+        <h3>새 기능: 긴 보고 접기</h3><p>대화의 긴 보고와 에이전트 팀장의 보고는 결론을 먼저 보여 주고, [더보기]를 누르면 전체를 보여 줘요.</p>
+        <h3>새 기능: 다음 할 일 안내 띠</h3><p>오른쪽 메뉴를 봐야 할 때 입력창 위에 안내 띠가 떠요.</p>
+        <h3>새 기능: 사진</h3><p>맥에서는 시안 댓글에 사진을 붙일 수 있고(글 없이 사진만 달아도 돼요), 사진 보기에서 이미지를 복사할 수 있어요. 사진 보기는 사진 밖을 눌러 닫을 수 있어요.</p>
+        <h3>바뀐 것: 할 일</h3><p>할 일 창의 설명 칸을 손잡이로 늘릴 수 있고, 언제와 작업량은 오른쪽으로 옮겼어요. 끝낸 할 일은 최근 30개만 남겨요. 업데이트하면 더 오래된 기록은 지워지고 되살릴 수 없어요(팀 할 일은 그대로예요).</p>
+        <h3>고친 것</h3><p>다 올린 뒤에도 푸시 알림이 남던 문제, 달력 머리줄이 넘치던 문제, 사이드바에 마우스를 올릴 때 진한 회색이 번쩍이던 문제를 고쳤어요. 50MB가 넘는 파일을 붙이면 폴더를 열지 않고 그 파일만 읽어요. 댓글 창 높이를 실제 크기에 맞추고, 누를 수 있는 곳에는 손 모양 커서를 보여 줘요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.1.3/MOOUAL-Track-1.1.3-windows-setup.exe" sparkle:os="windows" sparkle:edSignature="H+WhS3fh1Ygs5YBknnqI61Ja5Eo0Kw4khmGqhBrxzTT/m514s81aLLMQu9Lihfvxb6wezqcdgvuOMsn2/A8mCA==" length="21514889" type="application/octet-stream" />
+    </item>
+    <item>
+      <title>1.1.3</title>
       <pubDate>Fri, 11 Dec 2026 20:36:08 +0900</pubDate>
       <sparkle:version>29</sparkle:version>
       <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
