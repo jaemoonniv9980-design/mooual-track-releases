@@ -4,6 +4,19 @@
     <title>MOOUAL Track</title>
     <item>
       <title>1.1.5</title>
+      <pubDate>Wed, 16 Dec 2026 17:58:54 +0900</pubDate>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>1.1.5</sparkle:shortVersionString>
+      <mooual:summary>플러그인 화면에서 Figma 같은 MCP 서버에 바로 로그인할 수 있어요. "터미널에서 연결한 MCP 서버" 구역은 없어졌어요.</mooual:summary>
+      <description><![CDATA[
+        <h3>새 기능: 플러그인 화면에서 MCP 로그인</h3><p>Track에서 켠 플러그인의 MCP 서버(예: Figma)마다 연결 상태가 보여요. "로그인이 필요해요"가 보이면 [로그인]을 눌러 브라우저에서 로그인하면 "연결됨"으로 바뀌어요. 로그인하는 동안 [브라우저 다시 열기]와 [취소]를, 연결하지 못하면 까닭과 [다시 시도]를 보여 줘요. 한 번 로그인하면 앱을 다시 켜도 이어져요. 로그인 정보는 Claude Code가 보관하고, 앱은 보거나 저장하지 않아요.</p>
+        <h3>고친 것</h3><p>Figma 같은 플러그인의 MCP 서버를 켜도 터미널에서 한 로그인이 이어지지 않아 Track에서 쓰지 못하던 문제를 고쳤어요. 이제 앱 안에서 로그인하면 돼요.</p>
+        <h3>바뀐 것: 터미널에서 연결한 MCP 서버</h3><p>플러그인 화면의 "터미널에서 연결한 MCP 서버" 구역이 없어졌어요. 터미널에서 "claude mcp add"로 더한 서버를 켜 두었다면, 이제 그 서버는 Track 작업에 실리지 않아요. 같은 서버가 플러그인으로 있으면 플러그인 화면에서 그 플러그인을 켜고 로그인해 주세요. 터미널의 Claude Code에서는 그대로 쓸 수 있어요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.1.5/MOOUAL-Track-1.1.5-windows-setup.exe" sparkle:os="windows" sparkle:edSignature="yXbitZQ6pUEkddsyVXZSHIKFsTRns98SHa3N2M/CuV/ZZ80jZgGVNfuq64QUq7dASorx6kV8T4lorH378a4kDQ==" length="21549912" type="application/octet-stream" />
+    </item>
+    <item>
+      <title>1.1.5</title>
       <pubDate>Wed, 16 Dec 2026 17:50:58 +0900</pubDate>
       <sparkle:version>31</sparkle:version>
       <sparkle:shortVersionString>1.1.5</sparkle:shortVersionString>
