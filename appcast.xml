@@ -4,6 +4,20 @@
     <title>MOOUAL Track</title>
     <item>
       <title>1.1.4</title>
+      <pubDate>Wed, 16 Dec 2026 16:41:34 +0900</pubDate>
+      <sparkle:version>30</sparkle:version>
+      <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
+      <mooual:summary>위 막대에 화면 탭이 생겼어요. 탭을 끌어 순서를 바꾸고, 고정하고, 오른쪽 클릭으로 다룰 수 있어요.</mooual:summary>
+      <description><![CDATA[
+        <h3>새 기능: 화면 탭</h3><p>위 막대에 연 화면이 탭으로 쌓여요. 탭을 옮겨 다녀도 스크롤과 쓰던 글이 그대로 남고, 오른쪽 패널도 프로젝트마다 따로 기억해요. 작업 중이거나 승인을 기다리는 탭에는 표시가 붙어요. 탭이 넘치면 "+N"을 눌러 숨은 탭을 볼 수 있어요.</p>
+        <h3>새 기능: 탭 순서 바꾸기와 고정</h3><p>탭을 끌어서 순서를 바꿀 수 있어요. "+N" 목록 안에서도 끌어 바꿀 수 있어요. 프로젝트 탭은 고정할 수 있고, 고정한 탭은 왼쪽에 핀 표시와 함께 모여요. 탭을 오른쪽 클릭하면 고정하기·고정 풀기, 왼쪽·오른쪽으로 옮기기, 탭 닫기 메뉴가 나와요. 열어 둔 탭과 순서, 고정 상태는 앱을 다시 켜도 그대로예요.</p>
+        <h3>새 기능: 탭 단축키</h3><p>맥은 ⌘W로 탭을 닫고, ⌘1~⌘9로 탭을 고르고, ⌥⌘←/→로 탭을 옮겨요. 윈도우는 ⌘ 대신 Ctrl을 써요(Ctrl+W, Ctrl+1~9, Ctrl+Alt+←/→).</p>
+        <h3>고친 것</h3><p>앱 곳곳의 버튼(위 탭 줄, 계정 메뉴, 설정, 플러그인, 마감 일정, 파일 패널, 대화 등)에 마우스를 올리거나 뗄 때 진한 회색이 잠깐 번쩍이던 문제를 고쳤어요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.1.4/MOOUAL-Track-1.1.4-windows-setup.exe" sparkle:os="windows" sparkle:edSignature="2TVAAb7YXzbtd9IAjnZ7utIZ4rdTV5NDWfBcglASQfbHHVzcDn6c1biul4ds9MTcl3k6v/iGf68AdHzj+gRHDg==" length="21546880" type="application/octet-stream" />
+    </item>
+    <item>
+      <title>1.1.4</title>
       <pubDate>Wed, 16 Dec 2026 16:33:46 +0900</pubDate>
       <sparkle:version>30</sparkle:version>
       <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
