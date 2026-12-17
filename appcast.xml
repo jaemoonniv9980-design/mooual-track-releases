@@ -3,6 +3,19 @@
   <channel>
     <title>MOOUAL Track</title>
     <item>
+      <title>1.1.6</title>
+      <pubDate>Thu, 17 Dec 2026 10:46:57 +0900</pubDate>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>1.1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <mooual:summary>오른쪽 패널을 새 창으로 띄울 수 있어요. 웹 페이지를 읽는 web-fetch 에이전트도 앱에서 쓸 수 있어요.</mooual:summary>
+      <description><![CDATA[
+        <h3>새 기능: 오른쪽 패널을 새 창으로</h3><p>오른쪽 패널의 탭 막대에서 [새 창으로 띄우기]를 누르면 패널이 따로 떨어진 창으로 열려요. 패널 창은 메인 창에서 보고 있는 프로젝트를 따라가고, 패널을 여는 동작을 하면 패널 창이 앞으로 나와요. 다시 붙이려면 메인 창 머리말의 [패널 되돌리기]나 패널 창의 [메인 창으로 되돌리기]를 눌러요. 패널 창의 위치와 크기는 다음에도 기억해요.</p>
+        <h3>고친 것: web-fetch 에이전트</h3><p>Track 작업에서 웹 페이지를 읽는 web-fetch 에이전트가 막히던 문제를 고쳤어요. 이제 웹 주소의 내용이 필요할 때 이 에이전트를 쓸 수 있어요. "빠르게 진행"과 @명령으로 시작한 작업에서도 돼요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.1.6/MOOUAL-Track-1.1.6-macos.zip" sparkle:os="macos" sparkle:edSignature="2bplvTUkuRNunv64eJq8Nu/GusDXEcLhUAerJH2D1MIR94gHy5S/155fR5won5mdNY2538mS4u0tpzsgNcu9CA==" length="41036574" type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.1.5</title>
       <pubDate>Wed, 16 Dec 2026 17:58:54 +0900</pubDate>
       <sparkle:version>31</sparkle:version>
