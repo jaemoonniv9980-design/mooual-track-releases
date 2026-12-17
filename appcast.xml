@@ -3,6 +3,19 @@
   <channel>
     <title>MOOUAL Track</title>
     <item>
+      <title>1.1.7</title>
+      <pubDate>Thu, 17 Dec 2026 23:00:54 +0900</pubDate>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>1.1.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <mooual:summary>설정의 [구매하기]가 새 구매 페이지로 열려요. 문의 메일 주소가 contact@moodulelab.com으로 바뀌었어요.</mooual:summary>
+      <description><![CDATA[
+        <h3>바뀐 것: 구매하기</h3><p>설정의 사용권 줄에서 [구매하기]를 누르면 새 구매 페이지(www.moodulelab.com/mooual-track/buy)가 열려요. 사용권 줄에는 가격을 따로 적지 않고, 요금제와 가격은 구매 페이지에서 확인해요.</p>
+        <h3>바뀐 것: 문의 메일</h3><p>문의 메일 주소가 contact@moodulelab.com으로 바뀌었어요. 홈페이지, 구매 페이지, 영수증 메일에 모두 같은 주소가 적혀요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.1.7/MOOUAL-Track-1.1.7-macos.zip" sparkle:os="macos" sparkle:edSignature="NDHU9mfSHLhYHfP2F1qCk6kX50CYP7vOa5bqkFM73rO2TOxFBtcANFUGC85dQJzuOfW1K0UzA+1kd0kTDNnjBQ==" length="41036815" type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.1.6</title>
       <pubDate>Thu, 17 Dec 2026 10:56:44 +0900</pubDate>
       <sparkle:version>32</sparkle:version>
