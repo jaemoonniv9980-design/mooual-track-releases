@@ -3,6 +3,19 @@
   <channel>
     <title>MOOUAL Track</title>
     <item>
+      <title>1.1.10</title>
+      <pubDate>Sun, 20 Dec 2026 00:50:18 +0900</pubDate>
+      <sparkle:version>36</sparkle:version>
+      <sparkle:shortVersionString>1.1.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <mooual:summary>배포 카드를 보낸 뒤 질문에 답하면 배포 카드를 다시 보내요. @배포는 항상 배포 카드까지 보내요.</mooual:summary>
+      <description><![CDATA[
+        <h3>바뀐 것: 배포 카드 다시 보내기</h3><p>배포 카드를 보낸 뒤 질문에 답하면 배포 카드를 다시 보내요. 대화를 나눈 뒤에도 [배포하기]를 이어서 누를 수 있어요.</p>
+        <h3>바뀐 것: @배포는 배포 카드까지</h3><p>@배포는 항상 배포 카드까지 보내요. 배포할 수 없는 사정이 있어도 카드에 점검 결과와 먼저 할 일을 적어 보여 줘요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.1.10/MOOUAL-Track-1.1.10-macos.zip" sparkle:os="macos" sparkle:edSignature="7zvQGgL47DTnPs+li+sz0Qshq+v5YkMap5OAT0BJONtI2GlioEQ4WAXqdpfDXp0NnThQz1To//hWgY4YCgx4Dg==" length="41533067" type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.1.9</title>
       <pubDate>Sun, 20 Dec 2026 00:00:57 +0900</pubDate>
       <sparkle:version>35</sparkle:version>
