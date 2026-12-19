@@ -3,6 +3,20 @@
   <channel>
     <title>MOOUAL Track</title>
     <item>
+      <title>1.1.8</title>
+      <pubDate>Sat, 19 Dec 2026 15:35:33 +0900</pubDate>
+      <sparkle:version>34</sparkle:version>
+      <sparkle:shortVersionString>1.1.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <mooual:summary>미리 보기에서 html 시안을 태블릿·모바일 폭으로 볼 수 있어요. 커밋할 것이 없으면 합치기 화면만 보여요.</mooual:summary>
+      <description><![CDATA[
+        <h3>새 기능: 시안 폭 고르기(맥)</h3><p>미리 보기에서 html 시안을 열면 맨 위에 폭 고르기 줄이 생겨요. 창맞춤, 태블릿(768), 모바일(390) 중에서 골라 실제 화면 폭으로 볼 수 있어요. 칸이 고른 폭보다 좁으면 알려 줘요.</p>
+        <h3>새 기능: 커밋할 것이 없을 때</h3><p>바뀐 파일이 없을 때는 커밋 내용 칸 없이 [합치고 푸시하기](또는 [푸시하기]) 단추만 보여요.</p>
+        <h3>고친 것: 넓은 시안 미리 보기</h3><p>화면보다 넓은 html 시안을 처음 열면 폭에 맞춰 줄여 보여 줘요. 맥에서 한쪽이 잘려 보이던 시안도 한눈에 보여요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.1.8/MOOUAL-Track-1.1.8-macos.zip" sparkle:os="macos" sparkle:edSignature="zFoqGCM5tB0EvInFF2PMDgWRyh9OgHGSPtck0mG7yl7Iv2aLlUxWEHJnSYpbHfyPMIiqzKr+O5tG1TZl+9oUCg==" length="40938469" type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.1.7</title>
       <pubDate>Thu, 17 Dec 2026 23:11:42 +0900</pubDate>
       <sparkle:version>33</sparkle:version>
