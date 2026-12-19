@@ -3,6 +3,19 @@
   <channel>
     <title>MOOUAL Track</title>
     <item>
+      <title>1.1.9</title>
+      <pubDate>Sun, 20 Dec 2026 00:00:57 +0900</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>1.1.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <mooual:summary>배포 카드가 떠 있을 때도 탭에 승인 대기 표시가 떠요. 글자가 깨져 보이던 문제를 줄였어요.</mooual:summary>
+      <description><![CDATA[
+        <h3>고친 것: 배포 카드의 승인 대기 표시</h3><p>배포 카드가 떠 있을 때도 탭에 주황색 "!" 표시가 떠요. 배포 명령이 실행되는 동안은 작업 중으로 보여요.</p>
+        <h3>고친 것: 글자 깨짐</h3><p>글꼴(Pretendard) 파일 형식을 바꿔 가끔 글자가 깨져 보이던 문제를 줄였어요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.1.9/MOOUAL-Track-1.1.9-macos.zip" sparkle:os="macos" sparkle:edSignature="iOCx4BNdlu/1F/FY6QTsyHrGqltct6XZ+iCmc1fJA0VNPyb/knQ0llkKSb7D0CQrLaEfzg71qDCYWoAXWfAPDg==" length="41534629" type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.1.8</title>
       <pubDate>Sat, 19 Dec 2026 15:45:51 +0900</pubDate>
       <sparkle:version>34</sparkle:version>
