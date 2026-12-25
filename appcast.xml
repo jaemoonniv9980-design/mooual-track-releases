@@ -4,6 +4,20 @@
     <title>MOOUAL Track</title>
     <item>
       <title>1.1.11</title>
+      <pubDate>Fri, 25 Dec 2026 15:30:52 +0900</pubDate>
+      <sparkle:version>37</sparkle:version>
+      <sparkle:shortVersionString>1.1.11</sparkle:shortVersionString>
+      <mooual:summary>설정에서 Opus·Sonnet 5.6과 Fable 5.2 모델을 고를 수 있어요. 승인함 숫자와 목록이 같은 기준으로 세요.</mooual:summary>
+      <description><![CDATA[
+        <h3>새 기능: 새 모델 고르기</h3><p>설정에서 Opus 5.6, Sonnet 5.6, Fable 5.2 모델을 고를 수 있어요.</p>
+        <h3>고친 것: 승인함 숫자와 목록</h3><p>승인함에 보이는 숫자와 목록이 같은 기준으로 세요. 숫자와 목록 개수가 어긋나 보이던 일을 줄였어요.</p>
+        <h3>바뀐 것: 배포 트랙 안내</h3><p>배포 트랙에서 겹쳐 보이던 안내를 정리하고, 할 수 없는 요청을 거절할 때의 안내를 짧게 했어요.</p>
+        <h3>바뀐 것: 새 트랙 요청과 디자인 참고서</h3><p>새 트랙 요청에서 완주 카드와 질문 카드를 보내는 규칙을 더했어요. 처음부터 그리는 시안의 품질을 높이도록 디자인 참고서를 고쳤어요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.1.11/MOOUAL-Track-1.1.11-windows-setup.exe" sparkle:os="windows" sparkle:edSignature="d9Vw6E71vdD1DoH9+C61oQYHRq0sfeDo0MptDzGUVyH2JnqBGURRUoH7/bz9eauqrllJ2lCFdTFW2BuWcmm/Dw==" length="21921351" type="application/octet-stream" />
+    </item>
+    <item>
+      <title>1.1.11</title>
       <pubDate>Fri, 25 Dec 2026 15:20:32 +0900</pubDate>
       <sparkle:version>37</sparkle:version>
       <sparkle:shortVersionString>1.1.11</sparkle:shortVersionString>
