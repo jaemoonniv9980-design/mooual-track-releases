@@ -4,6 +4,18 @@
     <title>MOOUAL Track</title>
     <item>
       <title>1.2.2</title>
+      <pubDate>Fri, 01 Jan 2027 02:26:51 +0900</pubDate>
+      <sparkle:version>40</sparkle:version>
+      <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+      <mooual:summary>윈도우에서 Claude Code를 실행하지 못하던 문제를 고쳤어요.</mooual:summary>
+      <description><![CDATA[
+        <h3>고친 것: 윈도우에서 Claude Code 실행</h3><p>윈도우에서 트랙을 시작하면 "Claude Code를 실행하지 못했어요"가 뜨던 문제를 고쳤어요.</p>
+        <h3>고친 것: 잘못 뜨던 허용 요청</h3><p>빠르게 진행 중에 "허락이 없어서 Task를 하지 못했어요" 카드가 잘못 뜨던 것을 고쳤어요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.2.2/MOOUAL-Track-1.2.2-windows-setup.exe" sparkle:os="windows" sparkle:edSignature="aUv9jqrqLZNO/boVKzlpC2noGykeIbL7eEGbwbrEbZcQY3myE1/3rM6oxYCsuNlRl1FHxTe8r/2g1t+ZTSUABA==" length="21953481" type="application/octet-stream" />
+    </item>
+    <item>
+      <title>1.2.2</title>
       <pubDate>Fri, 01 Jan 2027 02:16:10 +0900</pubDate>
       <sparkle:version>40</sparkle:version>
       <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
