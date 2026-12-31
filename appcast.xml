@@ -3,6 +3,20 @@
   <channel>
     <title>MOOUAL Track</title>
     <item>
+      <title>1.2.3</title>
+      <pubDate>Fri, 01 Jan 2027 03:10:21 +0900</pubDate>
+      <sparkle:version>41</sparkle:version>
+      <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <mooual:summary>윈도우에서 사진 붙여넣기와 Git·플러그인 화면의 문제를 고쳤어요.</mooual:summary>
+      <description><![CDATA[
+        <h3>새 기능: 윈도우에서 사진·파일 붙여넣기</h3><p>윈도우에서도 Ctrl+V로 화면 캡처나 복사한 사진, 탐색기에서 복사한 파일을 입력창에 붙일 수 있어요. 사진 크게 보기의 "이미지 복사"도 윈도우에서 돼요.</p>
+        <h3>고친 것: 윈도우 Git 인식</h3><p>앱을 켠 뒤에 Git을 설치하면 검토 탭에 "git으로 바뀐 파일을 읽지 못했어요"가 뜨던 문제를 고쳤어요. 이제 앱을 다시 켜지 않아도 돼요.</p>
+        <h3>고친 것: 윈도우 한글 깨짐</h3><p>플러그인 화면에서 한글이 깨지며 "플러그인 목록을 읽지 못했어요"가 뜨던 문제를 고쳤어요. 한글 파일 이름과 브랜치 이름이 깨져 보이던 것도 함께 고쳤어요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.2.3/MOOUAL-Track-1.2.3-macos.zip" sparkle:os="macos" sparkle:edSignature="ev2LDIRqEEoXxWk4igMaGOt/qwRA21uquH1T2SAiYBLPoeB0TGgDLhHV25phfcnQv4HdHVv8mpENavGSnwmDAg==" length="41654469" type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.2.2</title>
       <pubDate>Fri, 01 Jan 2027 02:26:51 +0900</pubDate>
       <sparkle:version>40</sparkle:version>
