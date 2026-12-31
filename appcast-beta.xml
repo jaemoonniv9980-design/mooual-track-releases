@@ -4,6 +4,17 @@
     <title>MOOUAL Track</title>
     <item>
       <title>1.2.1</title>
+      <pubDate>Fri, 01 Jan 2027 01:53:27 +0900</pubDate>
+      <sparkle:version>39</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <mooual:summary>윈도우에서 처음 준비할 때 Git을 앱이 대신 설치해요.</mooual:summary>
+      <description><![CDATA[
+        <h3>고친 것: 윈도우 Git 설치</h3><p>윈도우에서 "Git 설치하기"를 누르면 내려받기 페이지만 열리던 것을, 앱이 winget으로 Git을 대신 설치하도록 바꿨어요. 관리자 허락 창이 뜨면 "예"를 눌러 주세요. winget이 없는 컴퓨터는 예전처럼 내려받기 페이지가 열려요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.2.1/MOOUAL-Track-1.2.1-windows-setup.exe" sparkle:os="windows" sparkle:edSignature="DOZjvwXiIn1bZTIBa39jMoirOOKTGPbbom5m9K3a6QdPNy8JZgZGBgSoi6uC3/1XQXjfoZZVQGHx6jlyghMDBA==" length="21950293" type="application/octet-stream" />
+    </item>
+    <item>
+      <title>1.2.1</title>
       <pubDate>Fri, 01 Jan 2027 01:36:45 +0900</pubDate>
       <sparkle:version>39</sparkle:version>
       <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
