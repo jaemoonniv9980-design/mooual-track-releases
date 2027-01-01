@@ -4,6 +4,19 @@
     <title>MOOUAL Track</title>
     <item>
       <title>1.2.4</title>
+      <pubDate>Sat, 02 Jan 2027 01:54:55 +0900</pubDate>
+      <sparkle:version>42</sparkle:version>
+      <sparkle:shortVersionString>1.2.4</sparkle:shortVersionString>
+      <mooual:summary>앱을 다시 깔았을 때 검토 탭이 실패하던 문제를 고쳤어요.</mooual:summary>
+      <description><![CDATA[
+        <h3>고친 것: 앱과 Git을 다시 깐 뒤 검토 탭 오류</h3><p>앱과 Git을 지우고 다시 설치했을 때 검토 탭에 "지정된 파일을 찾을 수 없습니다"가 뜨던 문제를 고쳤어요. 이제 앱을 켤 때마다 Git과 Claude Code를 뒤에서 다시 찾아보고, 없으면 준비 확인 화면으로 안내해요.</p>
+        <h3>바뀐 것: Git이 없을 때 안내</h3><p>검토 탭에서 Git이 없으면 "git이 없어요" 안내와 "준비 확인 화면 열기" 단추를 보여 줘요. 커밋할 때 Git이 없으면 조용히 넘어가지 않고 알려 줘요.</p>
+        <h3>고친 것: 윈도우 Git 찾기</h3><p>윈도우에서 Program Files (x86)나 "나만 쓰기"로 설치한 Git도 찾아요.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jaemoonniv9980-design/mooual-track-releases/releases/download/v1.2.4/MOOUAL-Track-1.2.4-windows-setup.exe" sparkle:os="windows" sparkle:edSignature="y1dxdHrFoWsBgxw+8GYNbWP6N6VanqlkrTf10KQjv8tSq6E42dDBf0uhv/1+PpZ9ykUV/oPLcGN33JxJYk3IDg==" length="21960378" type="application/octet-stream" />
+    </item>
+    <item>
+      <title>1.2.4</title>
       <pubDate>Sat, 02 Jan 2027 01:30:50 +0900</pubDate>
       <sparkle:version>42</sparkle:version>
       <sparkle:shortVersionString>1.2.4</sparkle:shortVersionString>
